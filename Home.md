@@ -10,4 +10,4 @@ You'll have to unzip MNIST_CSV.zip for the training and testing files.
 
 You can play with the layer sizes, and training iterations to see what accuracy you can get.
 
-The current settings have been giving about a 95% accuracy
+The current settings have been giving about a 95% accuracy in the 4 layer version
